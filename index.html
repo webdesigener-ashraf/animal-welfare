@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wildwood — Explore Nature</title>
+
+  <!-- Google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Skip link (accessibility) -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner container">
+      <div class="brand">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=200&auto=format&fit=crop&ixlib=rb-4.0.3&s=6a6f3f3c1f3a7a0e1c1b2f5f0df0b9c9" alt="leaf mark" />
+        <div>
+          <h1 class="site-title">Wildwood</h1>
+          <p class="tagline">a calm corner to explore forests, rivers & trails</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" role="navigation" aria-label="Primary">
+        <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="logo small" />
+        <ul>
+          <!-- commented li styling is present in CSS as requested -->
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero container" aria-labelledby="hero-heading">
+    <div class="hero-card">
+      <h2 id="hero-heading">Reconnect with the wild.</h2>
+      <p class="lead">
+        Breathe deeper. Walk quieter. Find new trails, hidden lakes and local wildlife guides. Wildwood helps you discover nature’s best spots responsibly.
+      </p>
+
+      <div class="hero-cta">
+        <a class="btn primary" href="#gallery">Explore the Gallery</a>
+        <a class="btn outline" href="#contact">Join mailing list</a>
+      </div>
+
+      <ul class="hero-features">
+        <li><strong>Guided hikes</strong> — local naturalists</li>
+        <li><strong>Conservation</strong> — responsible visiting tips</li>
+        <li><strong>Community</strong> — local events & cleanups</li>
+      </ul>
+    </div>
+
+    <figure class="hero-visual" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1e4b8f2f5b3f6b9c2ea63a4d0a1ea49e" alt="sunlight through forest canopy">
+      <figcaption class="visually-hidden">Sunlight through a forest canopy</figcaption>
+    </figure>
+  </section>
+
+  <main id="main-content" role="main" class="container">
+
+    <!-- About -->
+    <section id="about" class="about card">
+      <h2>About Wildwood</h2>
+      <p class="muted">We help people explore natural spaces with respect — preserving habitats while connecting visitors to the outdoors.</p>
+
+      <div class="about-flex">
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=66d6d6b8f2e3b9f9a8f2d9c9d7b6e8cf" alt="mountain valley">
+        <div>
+          <h3>Our mission</h3>
+          <p>Wildwood curates trails, wildlife notes, and seasonal checklists so that both first-time hikers and veteran naturalists can enjoy outdoors safely and ethically.</p>
+          <p>We work with park rangers and local conservation groups to recommend low-impact visiting strategies and host volunteer conservation days every quarter.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery (grid) -->
+    <section id="gallery" class="gallery card" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Gallery — Scenes from the field</h2>
+      <p class="muted">A small selection of photos captured by our community.</p>
+
+      <div class="grid">
+        <div class="grid-item">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=6a6f3f3c1f3a7a0e1c1b2f5f0df0b9c9" alt="dense green forest">
+        </div>
+        <div class="grid-item">
+          <img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=3d4b9b4b9c5e2f9c3f4b7d8e4c1f2d0b" alt="misty river morning">
+        </div>
+      </div>
+
+      <p class="caption">Tip: click any image to view a larger version (lightbox can be added later).</p>
+    </section>
+
+    <!-- Features (flex) -->
+    <section class="features card">
+      <h2>What you'll find</h2>
+      <div class="flex">
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=0b8a3a4b9a6f3e5b4b9c0b7e9a2d8f7d" alt="trail sign">
+          <h3>Marked Trails</h3>
+          <p>Short and long routes curated by difficulty and scenic value.</p>
+        </article>
+
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=9d7e1d2e3f4a5b6c7d8e9f0a1b2c3d4e" alt="wildlife observation">
+          <h3>Wildlife Notes</h3>
+          <p>Seasonal sighting notes and tips to observe without disturbing animals.</p>
+        </article>
+
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=1e4b8f2f5b3f6b9c2ea63a4d0a1ea49e" alt="lake at sunrise">
+          <h3>Peaceful Views</h3>
+          <p>Hidden lakes, canyon overlooks and sunrise spots to recharge.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact / Form -->
+    <section id="contact" class="contact card" aria-labelledby="contact-title">
+      <h2 id="contact-title">Get in touch</h2>
+      <p class="muted">Sign up for seasonal trail guides, event invites, and volunteer days.</p>
+
+      <form class="contact-form" action="#" method="post" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your full name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="message">Message (optional)</label>
+        <textarea id="message" name="message" placeholder="Tell us if you prefer hikes, birding, or conservation days"></textarea>
+
+        <div class="form-row">
+          <button class="btn primary" type="submit">Subscribe</button>
+          <p class="note small muted">We never share your email. Unsubscribe anytime.</p>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© 2025 Wildwood • Designed for nature lovers</p>
+      <div class="social">
+        <a aria-label="facebook" href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt=""></a>
+        <a aria-label="instagram" href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt=""></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
